@@ -1,35 +1,49 @@
-# AI Lead Router
+# AI Lead Routing System
 
-Simple lead routing demo that redirects users to a website or WhatsApp using Node.js.
+A lead routing system built with Node.js that dynamically redirects users based on data and business rules.
 
-This project demonstrates how a lead captured in a form can be automatically routed to different destinations based on simple logic.
+## 🚀 Overview
 
-The goal is to simulate a smart routing system used in marketing funnels.
+This project simulates a real-world lead qualification flow used in marketing funnels, where users are automatically routed to different destinations based on predefined logic.
 
----
+## ⚙️ Features
 
-## Features
-
-• Modern animated UI  
-• Node.js backend  
+• Modern UI with animated interactions  
+• Node.js backend (Express)  
 • Email-based routing logic  
-• Redirect to website or WhatsApp  
-• Progress indicator before redirect
+• Dynamic redirection (multiple destinations)  
+• Progress indicator before redirect  
 
----
+## 🧠 How it works
 
-## How it works
+1. User submits name and email through a form  
+2. The frontend sends the data to a Node.js backend  
+3. The backend applies routing logic  
+4. The user is redirected based on the result  
 
-1. User enters name and email  
-2. The form sends the lead to a Node.js backend  
-3. The backend checks routing rules  
-4. The user is redirected to the correct destination
+## 🔁 Example routing
 
-Example routing:
+- Existing lead → redirected to a specific page (e.g. checkout or internal flow)  
+- New lead → redirected to an alternative flow (e.g. WhatsApp or contact channel)  
 
-- Website → https://ascendaweb.com  
-- WhatsApp → https://wa.me/5585997712771
+## 🔁 Flow
 
----
+Form → Backend → Routing Logic → Redirect
 
-## Project Structure
+## 🛠 Tech Stack
+
+- JavaScript  
+- Node.js  
+- Express  
+
+## 📌 Purpose
+
+The goal of this project is to demonstrate how automation and conditional logic can be used to improve lead qualification and optimize conversion flows in digital products.
+
+## 💡 Real-world application
+
+This type of system can be used in:
+- Sales funnels  
+- Lead qualification systems  
+- Automated customer routing  
+- Marketing automation flows  
